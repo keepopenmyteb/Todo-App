@@ -1,42 +1,73 @@
 #root {
-  max-width: 1280px;
+  max-width: 500px;
   margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   padding: 2rem;
-  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f7f7f7;
+  color: #1a1a1a;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+h1 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: bold;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.todo-input-container {
+  display: flex;
+  width: 100%;
+  max-width: 400px;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+input[type="text"] {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
 }
 
-.card {
-  padding: 2em;
+button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
 }
 
-.read-the-docs {
-  color: #888;
+button.add { background: #61dafb; color: #fff; }
+button.add:hover { background: #21a1f1; }
+button.edit { background: #ffc107; color: #fff; }
+button.edit:hover { background: #e0a800; }
+button.delete { background: #ff4d4d; color: #fff; }
+button.delete:hover { background: #e60000; }
+
+ul {
+  width: 100%;
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+  margin: 0;
 }
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  border-radius: 8px;
+}
+
+input[type="checkbox"] { margin-right: 0.5rem; transform: scale(1.1); }
+
+li span { flex-grow: 1; }
+li input[type="text"] { flex-grow: 1; padding: 0.5rem; border-radius: 6px; border: 1px solid #ccc; }
+
+
